@@ -1,6 +1,6 @@
 {
     "version": "1.0.21",
-    "description": "Privacy-first media player for Windows 11 powered by VLC with auto-fix recovery and volume leveling.",
+    "description": "Privacy-first media player for Windows 10 & 11 powered by VLC with auto-fix recovery and volume leveling.",
     "homepage": "https://razorlinestudios.co.uk/app.php?slug=playsmith",
     "license": {
         "identifier": "Proprietary",
