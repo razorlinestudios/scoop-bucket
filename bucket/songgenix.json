@@ -1,6 +1,6 @@
 {
     "version": "1.0.0",
-    "description": "Offline AI music studio that generates full songs and backing tracks locally on Windows.",
+    "description": "Create unlimited AI songs & WAV tracks locally with 30s previews & lyric repair.",
     "homepage": "https://razorlinestudios.co.uk/app.php?slug=songgenix",
     "license": {
         "identifier": "Proprietary",
