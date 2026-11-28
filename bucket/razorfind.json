@@ -1,6 +1,6 @@
 {
     "version": "1.5.0",
-    "description": "Whole-drive instant file search engine with millisecond indexing, duplicate finder and real folder sizes.",
+    "description": "Whole-drive file search in milliseconds with duplicate finder & folder sizes.",
     "homepage": "https://razorlinestudios.co.uk/app.php?slug=razorfind",
     "license": {
         "identifier": "Freeware",
