@@ -1,6 +1,6 @@
 {
     "version": "1.0.1",
-    "description": "Private generative AI image creation studio running locally on Windows NVIDIA GPUs.",
+    "description": "Unlimited local AI images with FLUX.2, SDXL, Visual Memory & likeness checks.",
     "homepage": "https://razorlinestudios.co.uk/app.php?slug=picgenix",
     "license": {
         "identifier": "Proprietary",
