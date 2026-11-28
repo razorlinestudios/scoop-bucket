@@ -1,6 +1,6 @@
 {
     "version": "2.1.1",
-    "description": "PC diagnostic tool for repair shops and enthusiasts with self-checking stress tests and branded customer certificates.",
+    "description": "Plain-English PC diagnostics, Detective Mode, stress tests & branded PDF certs.",
     "homepage": "https://razorlinestudios.co.uk/app.php?slug=rigcheckpro",
     "license": {
         "identifier": "Proprietary",
