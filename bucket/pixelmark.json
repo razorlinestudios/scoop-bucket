@@ -1,6 +1,6 @@
 {
     "version": "1.0.1",
-    "description": "Batch watermark photos and PDFs locally with smart placement, protection score and EXIF scrubbing.",
+    "description": "Batch watermark photos & PDFs locally with AI/crop protection & EXIF scrubbing.",
     "homepage": "https://razorlinestudios.co.uk/app.php?slug=pixelmark",
     "license": {
         "identifier": "Proprietary",
