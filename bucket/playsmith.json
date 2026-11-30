@@ -1,6 +1,6 @@
 {
-    "version": "1.0.21",
-    "description": "Free VLC-powered media player with AutoFix, volume matching & TV casting.",
+    "version": "1.0.22",
+    "description": "Free VLC-powered media player with live audio-synced equaliser, AutoFix, volume matching & TV casting.",
     "homepage": "https://razorlinestudios.co.uk/app.php?slug=playsmith",
     "license": {
         "identifier": "Proprietary",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://razorlinestudios.co.uk/downloads/PlaySmith-Setup-1.0.21.exe",
-            "hash": "06641A7874689198243E82C87CC266C735504C031A728A78BDFC3DA6FB22C8E2"
+            "url": "https://razorlinestudios.co.uk/downloads/PlaySmith-Setup-1.0.22.exe",
+            "hash": "DD43CE89E0514A9ED4C4BEE89825DA507C3699818A7A68B0E885980248C4C0E7"
         }
     },
     "installer": {
-        "file": "PlaySmith-Setup-1.0.21.exe",
+        "file": "PlaySmith-Setup-1.0.22.exe",
         "args": [
             "/VERYSILENT",
             "/SUPPRESSMSGBOXES",
