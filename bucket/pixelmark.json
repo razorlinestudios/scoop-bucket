@@ -1,6 +1,6 @@
 {
-    "version": "1.0.1",
-    "description": "Batch watermark photos & PDFs locally with AI/crop protection & EXIF scrubbing.",
+    "version": "1.0.2",
+    "description": "Batch watermark photos & PDFs locally with AI/crop protection, EXIF scrubbing, and built-in Free Trial.",
     "homepage": "https://razorlinestudios.co.uk/app.php?slug=pixelmark",
     "license": {
         "identifier": "Proprietary",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://razorlinestudios.co.uk/downloads/PixelMark-Setup-1.0.1.exe",
-            "hash": "CE15EA10287678F8CBBC935989BEFAD35E8944C4853A3745EF6B4EB04B8EDF6C"
+            "url": "https://razorlinestudios.co.uk/downloads/PixelMark-Setup-1.0.2.exe",
+            "hash": "8FE21BD9D6097305E8D4CDF9A4A93738DD311F49FCC92042985CD3FD2801A05C"
         }
     },
     "installer": {
-        "file": "PixelMark-Setup-1.0.1.exe",
+        "file": "PixelMark-Setup-1.0.2.exe",
         "args": [
             "--silent"
         ]
