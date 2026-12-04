@@ -1,6 +1,6 @@
 {
-    "version": "1.0.2",
-    "description": "Unlimited local AI images with Visual Memory & likeness checks.",
+    "version": "1.0.3",
+    "description": "Try free before you buy — unlimited local AI images on Windows with Visual Memory & likeness checks.",
     "homepage": "https://razorlinestudios.co.uk/app.php?slug=picgenix",
     "license": {
         "identifier": "Proprietary",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://razorlinestudios.co.uk/downloads/PicGenix-Setup-1.0.2.exe",
-            "hash": "0A7F9C1E2A8D2B5C91858ADFA6993C354A9B8CC6ABC0DBE03A630FF871A2C1D9"
+            "url": "https://razorlinestudios.co.uk/downloads/PicGenix-Setup-1.0.3.exe",
+            "hash": "AE7D71BCD73D48743F9ACBE946AE148B4D7F3EBBB8887049FF74A1D438300312"
         }
     },
     "installer": {
-        "file": "PicGenix-Setup-1.0.2.exe",
+        "file": "PicGenix-Setup-1.0.3.exe",
         "args": [
             "--silent"
         ]
