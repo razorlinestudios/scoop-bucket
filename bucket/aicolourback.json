@@ -1,19 +1,19 @@
 {
-    "version": "1.0.2",
+    "version": "1.0.3",
     "description": "Colourise & restore black-and-white family photos locally with zero cloud fees.",
-    "homepage": "https://razorlinestudios.co.uk/app.php?slug=colourback",
+    "homepage": "https://razorlinestudios.co.uk/apps/colourback/",
     "license": {
         "identifier": "Proprietary",
         "url": "https://razorlinestudios.co.uk/licence.php"
     },
     "architecture": {
         "64bit": {
-            "url": "https://razorlinestudios.co.uk/downloads/AIColourBack-Setup-1.0.2.exe",
-            "hash": "C096C05903D32CC5275A30CB75F139E91118FD7637355994CB5091ACB65EF268"
+            "url": "https://razorlinestudios.co.uk/downloads/AIColourBack-Setup-1.0.3.exe",
+            "hash": "D18B49C63096B6756ADAE35A4D4CDF26148F817B69D2040ECC3C8143BE74BDEA"
         }
     },
     "installer": {
-        "file": "AIColourBack-Setup-1.0.2.exe",
+        "file": "AIColourBack-Setup-1.0.3.exe",
         "args": [
             "--silent"
         ]
