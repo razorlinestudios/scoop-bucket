@@ -1,6 +1,6 @@
 {
-    "version": "1.0.3",
-    "description": "Colourise & restore black-and-white family photos locally with zero cloud fees.",
+    "version": "1.1.0",
+    "description": "Colourise & improve black-and-white family photos and videos 100% offline on Windows with zero cloud fees.",
     "homepage": "https://razorlinestudios.co.uk/apps/colourback/",
     "license": {
         "identifier": "Proprietary",
@@ -8,18 +8,18 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://razorlinestudios.co.uk/downloads/AIColourBack-Setup-1.0.3.exe",
-            "hash": "D18B49C63096B6756ADAE35A4D4CDF26148F817B69D2040ECC3C8143BE74BDEA"
+            "url": "https://razorlinestudios.co.uk/downloads/AIColourBack-Setup-1.1.0.exe",
+            "hash": "037381F214D2A7549F1162DA613A34B7C75FAFFAC46C1A37F29629E982DD99E8"
         }
     },
     "installer": {
-        "file": "AIColourBack-Setup-1.0.3.exe",
+        "file": "AIColourBack-Setup-1.1.0.exe",
         "args": [
             "--silent"
         ]
     },
     "checkver": {
-        "url": "https://razorlinestudios.co.uk/app.php?slug=colourback",
-        "regex": "Version ([\\d.]+)"
+        "url": "https://razorlinestudios.co.uk/updates/colourback.json",
+        "jsonpath": "$.version"
     }
 }
