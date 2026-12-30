@@ -1,0 +1,25 @@
+{
+  "version": "1.2.8",
+  "description": "Turn any song into a beat-reactive MP4 music video 100% offline on Windows 10 & 11 — 6 animated visualisers, custom video clips & photos, timed lyrics, storyboard scenes, up to 4K export, and 10 languages including Arabic (full right-to-left layout). £9.99 one-time licence (no subscription, no monthly credits).",
+  "homepage": "https://razorlinestudios.co.uk/app.php?slug=scenegenix",
+  "license": {
+    "identifier": "Proprietary",
+    "url": "https://razorlinestudios.co.uk/licence.php"
+  },
+  "architecture": {
+    "64bit": {
+      "url": "https://razorlinestudios.co.uk/downloads/SceneGenix-Setup-1.2.8.exe",
+      "hash": "C3E0CC0F5EDFC1BC83A5F064A53F3390EC377E01D20DE7B95CAC78E8E8896B98"
+    }
+  },
+  "installer": {
+    "file": "SceneGenix-Setup-1.2.8.exe",
+    "args": [
+      "--silent"
+    ]
+  },
+  "checkver": {
+    "url": "https://razorlinestudios.co.uk/updates/scenegenix.json",
+    "jsonpath": "$.version"
+  }
+}
