@@ -1,6 +1,6 @@
 {
-    "version": "1.0.3",
-    "description": "Create unlimited AI songs & WAV tracks locally with 30s previews & lyric repair.",
+    "version": "1.0.4",
+    "description": "Create unlimited AI songs & WAV tracks locally with 30s previews & lyric repair. Now available in 10 languages: English, Spanish, Portuguese (Brazil), French, German, Italian, Hindi, Arabic (with full right-to-left layout), Japanese, and Korean.",
     "homepage": "https://razorlinestudios.co.uk/apps/songgenix/",
     "license": {
         "identifier": "Proprietary",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://razorlinestudios.co.uk/downloads/SongGenix-Setup-1.0.3.exe",
-            "hash": "780DF01B2E0ED6212A3F9584FC2A04E418BE19C9D1F8E75DCBCB85219AE1AD6A"
+            "url": "https://razorlinestudios.co.uk/downloads/SongGenix-Setup-1.0.4.exe",
+            "hash": "B2CD190F4C7087DDBCD3043D8A9C999D2464BCB24C29340A04E3C3B6B56968F4"
         }
     },
     "installer": {
-        "file": "SongGenix-Setup-1.0.3.exe",
+        "file": "SongGenix-Setup-1.0.4.exe",
         "args": [
             "--silent"
         ]
