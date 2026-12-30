@@ -1,6 +1,6 @@
 {
-    "version": "2.1.1",
-    "description": "Plain-English PC diagnostics, Detective Mode, stress tests & branded PDF certs.",
+    "version": "2.1.3",
+    "description": "Plain-English PC diagnostics, Detective Mode, stress tests & branded PDF certs. Now available in 10 languages: English, Spanish, Portuguese (Brazil), French, German, Italian, Hindi, Arabic (with full right-to-left layout), Japanese, and Korean.",
     "homepage": "https://razorlinestudios.co.uk/app.php?slug=rigcheckpro",
     "license": {
         "identifier": "Proprietary",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://razorlinestudios.co.uk/downloads/RigCheckPro-Setup-2.1.1.exe",
-            "hash": "2EED9B7A5363C751D86139A0AB82D91A36F0F5C49701BDDB5B1396082F7BEDBA"
+            "url": "https://razorlinestudios.co.uk/downloads/RigCheckPro-Setup-2.1.3.exe",
+            "hash": "D4DCA8192CAFBDB0DBB621D83D063FF61DA575EB70259E52763D290959A1588F"
         }
     },
     "installer": {
-        "file": "RigCheckPro-Setup-2.1.1.exe",
+        "file": "RigCheckPro-Setup-2.1.3.exe",
         "args": [
             "--silent"
         ]
