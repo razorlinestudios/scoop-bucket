@@ -1,6 +1,6 @@
 {
-    "version": "1.5.0",
-    "description": "Whole-drive file search in milliseconds with duplicate finder & folder sizes.",
+    "version": "1.5.3",
+    "description": "Whole-drive file search in milliseconds with duplicate finder & folder sizes. Now available in 10 languages: English, Spanish, Portuguese (Brazil), French, German, Italian, Hindi, Arabic (with full right-to-left layout), Japanese, and Korean.",
     "homepage": "https://razorlinestudios.co.uk/app.php?slug=razorfind",
     "license": {
         "identifier": "Freeware",
@@ -9,7 +9,7 @@
     "architecture": {
         "64bit": {
             "url": "https://razorlinestudios.co.uk/downloads/RazorFind-Setup.exe",
-            "hash": "292D09C9A3B24EF66171B3427E1854702A79C63F33EB63FDCC6D7B9D8683AD13"
+            "hash": "31F1B35C642695BDA9E2A69540A8094ADB8C7D90CF2138F135F56A17D1B4B193"
         }
     },
     "installer": {
