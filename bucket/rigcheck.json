@@ -1,6 +1,6 @@
 {
-    "version": "1.0.8",
-    "description": "Free 0-100 PC health score, plain-English fixes, upgrade advice & PDF reports.",
+    "version": "1.0.10",
+    "description": "Free 0-100 PC health score, plain-English fixes, upgrade advice & PDF reports. Now available in 10 languages: English, Spanish, Portuguese (Brazil), French, German, Italian, Hindi, Arabic (with full right-to-left layout), Japanese, and Korean.",
     "homepage": "https://razorlinestudios.co.uk/app.php?slug=rigcheck",
     "license": {
         "identifier": "Freeware",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://razorlinestudios.co.uk/downloads/RigCheck-Setup-1.0.8.exe",
-            "hash": "9EF7400EDD1B4A15BB2768CEBEF8EFAC0F2FBD473133F691E40463744E293D55"
+            "url": "https://razorlinestudios.co.uk/downloads/RigCheck-Setup-1.0.10.exe",
+            "hash": "F24A81E15887B3D4086B98A7980EE755B4A962CB0E9C4824A5258B04D0295803"
         }
     },
     "installer": {
-        "file": "RigCheck-Setup-1.0.8.exe",
+        "file": "RigCheck-Setup-1.0.10.exe",
         "args": [
             "--silent"
         ]
