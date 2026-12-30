@@ -1,6 +1,6 @@
 {
-    "version": "1.0.2",
-    "description": "Batch watermark photos & PDFs locally with AI/crop protection, EXIF scrubbing, and built-in Free Trial.",
+    "version": "1.0.3",
+    "description": "Batch watermark photos & PDFs locally with AI/crop protection, EXIF scrubbing, and built-in Free Trial. Now available in 10 languages: English, Spanish, Portuguese (Brazil), French, German, Italian, Hindi, Arabic (with full right-to-left layout), Japanese, and Korean.",
     "homepage": "https://razorlinestudios.co.uk/app.php?slug=pixelmark",
     "license": {
         "identifier": "Proprietary",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://razorlinestudios.co.uk/downloads/PixelMark-Setup-1.0.2.exe",
-            "hash": "8FE21BD9D6097305E8D4CDF9A4A93738DD311F49FCC92042985CD3FD2801A05C"
+            "url": "https://razorlinestudios.co.uk/downloads/PixelMark-Setup-1.0.3.exe",
+            "hash": "6E29BDACD38A2502086D1D2E50F84E09FDC636D532CFD8839035E65B1C8A61B1"
         }
     },
     "installer": {
-        "file": "PixelMark-Setup-1.0.2.exe",
+        "file": "PixelMark-Setup-1.0.3.exe",
         "args": [
             "--silent"
         ]
