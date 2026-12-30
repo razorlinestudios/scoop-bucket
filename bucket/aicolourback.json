@@ -1,6 +1,6 @@
 {
-    "version": "1.1.0",
-    "description": "Colourise & improve black-and-white family photos and videos 100% offline on Windows with zero cloud fees.",
+    "version": "1.2.1",
+    "description": "Colourise & improve black-and-white family photos and videos 100% offline on Windows with zero cloud fees. Now available in 10 languages: English, Spanish, Portuguese (Brazil), French, German, Italian, Hindi, Arabic (with full right-to-left layout), Japanese, and Korean.",
     "homepage": "https://razorlinestudios.co.uk/apps/colourback/",
     "license": {
         "identifier": "Proprietary",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://razorlinestudios.co.uk/downloads/AIColourBack-Setup-1.1.0.exe",
-            "hash": "1813808CEFC05BAEAF81D7A8898549EE99336FAD18116452E3B5569A5DEE321A"
+            "url": "https://razorlinestudios.co.uk/downloads/AIColourBack-Setup-1.2.1.exe",
+            "hash": "38BC565CCD85AF4C38A6DE67DAFFF147ADC296B1AFC350EE95FA49D101BBF09E"
         }
     },
     "installer": {
-        "file": "AIColourBack-Setup-1.1.0.exe",
+        "file": "AIColourBack-Setup-1.2.1.exe",
         "args": [
             "--silent"
         ]
