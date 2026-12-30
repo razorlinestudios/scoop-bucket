@@ -1,6 +1,6 @@
 {
-    "version": "1.0.3",
-    "description": "Try free before you buy — unlimited local AI images on Windows with Visual Memory & likeness checks.",
+    "version": "1.0.6",
+    "description": "Try free before you buy — unlimited local AI images on Windows with Visual Memory & likeness checks. Now available in 10 languages: English, Spanish, Portuguese (Brazil), French, German, Italian, Hindi, Arabic (with full right-to-left layout), Japanese, and Korean.",
     "homepage": "https://razorlinestudios.co.uk/app.php?slug=picgenix",
     "license": {
         "identifier": "Proprietary",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://razorlinestudios.co.uk/downloads/PicGenix-Setup-1.0.3.exe",
-            "hash": "AE7D71BCD73D48743F9ACBE946AE148B4D7F3EBBB8887049FF74A1D438300312"
+            "url": "https://razorlinestudios.co.uk/downloads/PicGenix-Setup-1.0.6.exe",
+            "hash": "F429FE007F3DD6D4E4808D66BCFC6F243214D64330F9238002A86AC2F332FF72"
         }
     },
     "installer": {
-        "file": "PicGenix-Setup-1.0.3.exe",
+        "file": "PicGenix-Setup-1.0.6.exe",
         "args": [
             "--silent"
         ]
